@@ -4,7 +4,42 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️# 👋 Hi, I'm Mohil C!
+
+🎓 B.Tech Computer Science and Engineering (Artificial Intelligence) student at MBCCET, Kerala.
+
+🚀 Passionate about building intelligent systems at the intersection of **Artificial Intelligence, Machine Learning, Robotics, and Drone Technology**.
+
+💡 I enjoy transforming innovative ideas into real-world solutions through software development, AI-powered applications, and embedded systems.
+
+### 🔭 What I'm Working On
+- 🤖 AI/ML applications and intelligent agents
+- 🚁 Autonomous drones and UAV systems
+- 🧠 Lightweight LLMs and agentic AI
+- 🌐 Full-stack development and interactive dashboards
+- 🔬 Computer Vision and real-time object detection
+
+### 🛠️ Technologies & Tools
+- **Languages:** Python, JavaScript, TypeScript, C, C++
+- **AI/ML:** YOLOv8, OpenCV, Machine Learning, Gemini API
+- **Web Development:** React, Node.js, Flask, HTML, CSS
+- **Embedded & Robotics:** ESP32, PX4, ArduPilot, QGroundControl
+- **Tools:** Git, GitHub, Linux, VS Code
+
+### 🌱 Currently Learning
+- Advanced AI/ML and Deep Learning
+- Agentic AI and LLM architectures
+- Autonomous navigation and drone systems
+- Rust and scalable backend engineering
+
+### 🎯 My Goal
+To build meaningful technology that solves real-world problems and makes intelligent systems more accessible.
+
+### 📫 Connect With Me
+- 💼 LinkedIn: [Mohil C](https://linkedin.com/in/mohil-c-469955292)
+- 💻 GitHub: [Mohilc](https://github.com/Mohilc)
+
+*"Building, experimenting, and learning one project at a time."* 🚀</em>
 
 
 ## 📊 GitHub Stats & Trophies
